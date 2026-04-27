@@ -1,0 +1,19 @@
+{
+  "_comment": "项目安装样板。复制到 <repo>/.github/hooks/ask-counter.json，并把脚本放到 <repo>/scripts/copilot-counter.mjs（或调整路径）。",
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "type": "command",
+        "command": "node scripts/copilot-counter.mjs reset",
+        "timeout": 5
+      }
+    ],
+    "PostToolUse": [
+      {
+        "type": "command",
+        "command": "node scripts/copilot-counter.mjs increment",
+        "timeout": 5
+      }
+    ]
+  }
+}

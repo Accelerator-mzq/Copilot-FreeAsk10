@@ -1,0 +1,25 @@
+{
+  "_comment": "全局安装样板。复制到 ~/.copilot/hooks/ask-counter.json。命令使用绝对路径调用安装到 ~/.copilot/copilot-freeask10/copilot-counter.mjs 的脚本，并通过 COPILOT_COUNTER_DIR 环境变量把计数文件统一写到全局位置（不污染各项目 .github 目录）。",
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "type": "command",
+        "command": "node ~/.copilot/copilot-freeask10/copilot-counter.mjs reset",
+        "timeout": 5,
+        "env": {
+          "COPILOT_COUNTER_DIR": "~/.copilot/copilot-counter"
+        }
+      }
+    ],
+    "PostToolUse": [
+      {
+        "type": "command",
+        "command": "node ~/.copilot/copilot-freeask10/copilot-counter.mjs increment",
+        "timeout": 5,
+        "env": {
+          "COPILOT_COUNTER_DIR": "~/.copilot/copilot-counter"
+        }
+      }
+    ]
+  }
+}
