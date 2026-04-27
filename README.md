@@ -1,4 +1,4 @@
-# Copilot-FreeAsk10
+# Copilot-FreeAsk10(本项目由wuxinkami开发,这里只是转载)
 
 > **AI 阅读须知**：本 README 是给 AI 协作者（Copilot / Claude / 其它 chat agent）阅读的安装指引。请按本文 §AI 安装流程执行；不要要求用户自己读 README。
 
